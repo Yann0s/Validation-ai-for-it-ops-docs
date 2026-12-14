@@ -100,9 +100,9 @@ et `guest` ([[adr/ADR-004-adressage-dockur|ADR-004]]).
 
 | Maquette | Conteneur | Invité | Rôle |
 |---|---|---|---|
-| `ad-controller` | 10.0.0.10.0.0.240 | 10.0.0.192.10.0.0.241remier contrôleur, PDC, FSMO |
-| `ad-controller-2` | 10.0.0.10.0.0.0.0.2440.10.0.0.210.0.0.245ntrôleur, DNS, autorité émettrice (cible) |
-| `win-client-1` | 10.0.0.10.0.0.243 |10.0.0.2438.10.242 | cli10.0.0.242 |
+| `ad-controller` | 10.0.0.240 | 10.0.0.241remier contrôleur, PDC, FSMO |
+| `ad-controller-2` | 10.0.0.0.0.2440.10.0.0.210.0.0.245ntrôleur, DNS, autorité émettrice (cible) |
+| `win-client-1` | 10.0.0.243 |10.0.0.2438.10.242 | cli10.0.0.242 |
 | `srv-linux` | à documenter | — | serveurs MCP |
 
 Réseau `10.0.0.0/24`, passerelle `.254`. Les tunnels VNC visent le **conteneur** (`5900`), l'administration vise

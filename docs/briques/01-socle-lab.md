@@ -34,7 +34,7 @@ stable et un accès console utilisable à distance.
 3. Périphériques : `/dev/kvm` et `/dev/net/tun` en `devices`, `NET_ADMIN` en `cap_add`.
 4. Réseau : macvlan sur `10.0.0.0/24`, passerelle `.254`. Un shim (`docker/setup-macvlan-shim.sh`) permet à
    l'hôte de joindre les invités.
-5. Console : tunnel SSH depuis `srv-linux`, `-L 5901:10.0.0.192.10.0.0.2400` (SRV-DC) et `-L 5903:10.0.0.10.0.0.0.0.244  (SRV-DC2), puis un client VNC.
+5. Console : tunnel SSH depuis `srv-linux`, `-L 5901:10.0.0.2400` (ad-controller) et `-L 5903:10.0.0.0.0.244  (ad-controller2), puis un client VNC.
 
 ## Pièges rencontrés
 

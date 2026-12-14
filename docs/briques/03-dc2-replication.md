@@ -10,7 +10,7 @@ updated: 2026-12-12
 
 # 03 · Second contrôleur, réplication
 
-`SRV-DC2` (conteneur `10.0.0.10.0.0.244`, invité `10.0.0.192.10.0.0.245promu contrôleur de domaine, réplication vérifiée
+`ad-controller2` (conteneur `10.0.0.244`, invité `10.0.0.245promu contrôleur de domaine, réplication vérifiée
 dans les deux sens. Il reste la bascule FSMO et le rapatriement des preuves : c'est ce qui maintient la brique en `wip`.
 
 ## Objectif
@@ -24,7 +24,7 @@ deux choses qu'un agent MCP doit savoir vérifier, pas seulement provoquer.
 - **Aucun rôle DHCP sur les contrôleurs du lab.** Le DHCP est fourni par le réseau (routeur du lab) ;
   les DC ne portent qu'AD DS et DNS. Un service à bail sur un DC complique la sauvegarde et la restauration
   de l'annuaire sans rien apporter à la démonstration.
-- `DISK_FMT=qcow2` sur `SRV-DC2` (disque de 80 Go), OEM dédié dans `docker/oem-ad-controller-2/` pour l'automatisation
+- `DISK_FMT=qcow2` sur `ad-controller2` (disque de 80 Go), OEM dédié dans `docker/oem-ad-controller-2/` pour l'automatisation
   de la promotion.
 
 ## Procédure
@@ -42,7 +42,7 @@ repadmin /showrepl
 netdom query fsmo
 ```
 
-Puis test de bascule : transfert d'un rôle FSMO vers `SRV-DC2`, vérification, retour.
+Puis test de bascule : transfert d'un rôle FSMO vers `ad-controller2`, vérification, retour.
 
 ## Pièges rencontrés
 
@@ -56,7 +56,7 @@ Puis test de bascule : transfert d'un rôle FSMO vers `SRV-DC2`, vérification, 
 
 ## Reste à faire
 
-- Bascule d'un rôle FSMO vers `SRV-DC2`, vérification, retour.
+- Bascule d'un rôle FSMO vers `ad-controller2`, vérification, retour.
 - Rapatriement des preuves (voir plus bas) et passage en `verified`.
 
 ## Checklist de validation
