@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>AI for IT &amp; OPS — documentation</title>
+      <link>https://yann0s.github.io/ai-for-it-ops-docs</link>
+      <description>Les dernières 10 notes on AI for IT &amp; OPS — documentation</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>ADR-001 — La documentation est du code</title>
+    <link>https://yann0s.github.io/ai-for-it-ops-docs/adr/adr-001-docs-as-code</link>
+    <guid>https://yann0s.github.io/ai-for-it-ops-docs/adr/adr-001-docs-as-code</guid>
+    <description><![CDATA[ ADR-001 — La documentation est du code Contexte Deux projets, un corpus : un lab d’infrastructure qui change à chaque brique, et une chaîne YouTube qui en tire des épisodes. ]]></description>
+    <pubDate>Fri, 11 Dec 2026 23:00:00 GMT</pubDate>
+  </item><item>
+    <title>ADR-002 — Un dépôt, deux sorties</title>
+    <link>https://yann0s.github.io/ai-for-it-ops-docs/adr/adr-002-depot-unique</link>
+    <guid>https://yann0s.github.io/ai-for-it-ops-docs/adr/adr-002-depot-unique</guid>
+    <description><![CDATA[ ADR-002 — Un dépôt, deux sorties Contexte Le corpus contient à la fois de la matière publiable (méthode, parcours d’apprentissage, principes) et des éléments qui ne doivent pas sortir (adressage du lab, chemins internes, extraits de journal). ]]></description>
+    <pubDate>Fri, 11 Dec 2026 23:00:00 GMT</pubDate>
+  </item><item>
+    <title>ADR-003 — Quartz pour le web, Obsidian pour l&#039;édition</title>
+    <link>https://yann0s.github.io/ai-for-it-ops-docs/adr/adr-003-quartz</link>
+    <guid>https://yann0s.github.io/ai-for-it-ops-docs/adr/adr-003-quartz</guid>
+    <description><![CDATA[ ADR-003 — Quartz pour le web, Obsidian pour l’édition Contexte Le corpus est écrit pendant qu’on manipule des machines : il faut un éditeur qui ouvre vite, travaille hors ligne et gère les liens internes. ]]></description>
+    <pubDate>Fri, 11 Dec 2026 23:00:00 GMT</pubDate>
+  </item><item>
+    <title>ADR-006 — Le journal des prompts est un export, pas une saisie</title>
+    <link>https://yann0s.github.io/ai-for-it-ops-docs/adr/adr-006-journal-automatique</link>
+    <guid>https://yann0s.github.io/ai-for-it-ops-docs/adr/adr-006-journal-automatique</guid>
+    <description><![CDATA[ ADR-006 — Le journal des prompts est un export, pas une saisie Contexte « Reproductible depuis le dépôt » est l’argument central du projet. ]]></description>
+    <pubDate>Fri, 11 Dec 2026 23:00:00 GMT</pubDate>
+  </item><item>
+    <title>Socle documentaire — dépôt, schéma, site, journal</title>
+    <link>https://yann0s.github.io/ai-for-it-ops-docs/briques/00-socle-documentaire</link>
+    <guid>https://yann0s.github.io/ai-for-it-ops-docs/briques/00-socle-documentaire</guid>
+    <description><![CDATA[ 00 · Socle documentaire Cette brique ne décrit pas le lab : elle décrit le système qui documente le lab. ]]></description>
+    <pubDate>Tue, 08 Dec 2026 23:00:00 GMT</pubDate>
+  </item><item>
+    <title>AI for IT &amp; OPS — documentation</title>
+    <link>https://yann0s.github.io/ai-for-it-ops-docs/</link>
+    <guid>https://yann0s.github.io/ai-for-it-ops-docs/</guid>
+    <description><![CDATA[ Documentation du projet Deux projets, un corpus : le lab (maquettes Windows Server / Active Directory via Dockur, pilotées par des agents MCP) et la chaîne YouTube qui les raconte. ]]></description>
+    <pubDate>Tue, 08 Dec 2026 23:00:00 GMT</pubDate>
+  </item><item>
+    <title>adr</title>
+    <link>https://yann0s.github.io/ai-for-it-ops-docs/adr/</link>
+    <guid>https://yann0s.github.io/ai-for-it-ops-docs/adr/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 12 Dec 2026 12:32:45 GMT</pubDate>
+  </item><item>
+    <title>briques</title>
+    <link>https://yann0s.github.io/ai-for-it-ops-docs/briques/</link>
+    <guid>https://yann0s.github.io/ai-for-it-ops-docs/briques/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 12 Dec 2026 12:32:45 GMT</pubDate>
+  </item><item>
+    <title>Index des étiquettes</title>
+    <link>https://yann0s.github.io/ai-for-it-ops-docs/tags/</link>
+    <guid>https://yann0s.github.io/ai-for-it-ops-docs/tags/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 12 Dec 2026 12:32:45 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
