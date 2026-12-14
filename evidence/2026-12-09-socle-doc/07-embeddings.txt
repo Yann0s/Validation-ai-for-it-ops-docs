@@ -1,0 +1,11 @@
+# Test réel de l'endpoint d'embeddings (ADR-008)
+# 2026-12-09T18:46:12
+
+POST https://openrouter.ai/api/v1/embeddings
+model=openai/text-embedding-3-small  inputs=2
+réponse : model=text-embedding-3-small  dimensions=[1536, 1536]  usage={'prompt_tokens': 36, 'total_tokens': 36, 'cost': 7.2e-07, 'is_byok': False, 'cost_details': {'upstream_inference_cost': 7.2e-07, 'upstream_inference_prompt_cost': 7.2e-07, 'upstream_inference_completions_cost': 0}}
+
+extrait (8 premières valeurs du 1er vecteur) :
+[0.0269, 0.05545, -0.00125, -0.05521, -0.0157, 0.03555, -0.02547, -0.01428]
+
+Conclusion : 1536 dimensions confirmées, coût négligeable (usage.tokens ci-dessus).

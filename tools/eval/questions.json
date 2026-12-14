@@ -1,0 +1,133 @@
+[
+  {
+    "q": "comment promouvoir un second contrôleur de domaine ?",
+    "expect": [
+      "docs/briques/03-dc2-replication.md"
+    ]
+  },
+  {
+    "q": "quelle commande crée la forêt aiitops.local ?",
+    "expect": [
+      "docs/briques/02-ad-ds.md"
+    ]
+  },
+  {
+    "q": "pourquoi les URL de CRL doivent-elles être en HTTP ?",
+    "expect": [
+      "docs/adr/ADR-005-pki-http.md",
+      "docs/briques/04-pki-adcs.md"
+    ]
+  },
+  {
+    "q": "quel template de certificat pour un serveur web ?",
+    "expect": [
+      "docs/briques/04-pki-adcs.md"
+    ]
+  },
+  {
+    "q": "comment vérifier la réplication entre les deux contrôleurs ?",
+    "expect": [
+      "docs/briques/03-dc2-replication.md"
+    ]
+  },
+  {
+    "q": "quelles sont les deux adresses d'une maquette Dockur ?",
+    "expect": [
+      "docs/adr/ADR-004-adressage-dockur.md",
+      "docs/dat/dat.md"
+    ]
+  },
+  {
+    "q": "quelle est la taille et l'occupation de /vm-gold ?",
+    "expect": [
+      "docs/dat/dat.md",
+      "docs/briques/01-socle-lab.md"
+    ]
+  },
+  {
+    "q": "quels outils MCP expose le serveur documentaire ?",
+    "expect": [
+      "docs/briques/07-rag-mcp.md",
+      "docs/dat/dat.md"
+    ]
+  },
+  {
+    "q": "l'agent peut-il écrire dans Active Directory sans approbation ?",
+    "expect": [
+      "docs/briques/08-pilotage-hermes.md",
+      "docs/dat/dat.md",
+      "docs/briques/05-serveur-mcp.md"
+    ]
+  },
+  {
+    "q": "comment le journal des prompts est-il produit ?",
+    "expect": [
+      "docs/adr/ADR-006-journal-automatique.md",
+      "docs/briques/00-socle-documentaire.md"
+    ]
+  },
+  {
+    "q": "quel modèle d'embedding est utilisé et pourquoi ?",
+    "expect": [
+      "docs/adr/ADR-008-embeddings-api.md"
+    ]
+  },
+  {
+    "q": "quelle base de données porte l'index documentaire ?",
+    "expect": [
+      "docs/briques/06-postgres.md",
+      "docs/dat/dat.md"
+    ]
+  },
+  {
+    "q": "que se passe-t-il si une page est marquée verified sans preuve ?",
+    "expect": [
+      "docs/briques/00-socle-documentaire.md",
+      "README.md"
+    ]
+  },
+  {
+    "q": "quels sont les trois verbes de labctl ?",
+    "expect": [
+      "docs/briques/09-automatisation-dockur.md"
+    ]
+  },
+  {
+    "q": "quel incident a été constaté sur le dépôt public des démos ?",
+    "expect": [
+      "journal/incidents/2026-12-09-secret-compose-public.md"
+    ]
+  },
+  {
+    "q": "quelles décisions ont été validées le 9 décembre ?",
+    "expect": [
+      "journal/decisions/2026-12-09-cadrage-documentation.md"
+    ]
+  },
+  {
+    "q": "pourquoi Quartz plutôt que MkDocs ?",
+    "expect": [
+      "docs/adr/ADR-003-quartz.md",
+      "docs/dat/dat.md"
+    ]
+  },
+  {
+    "q": "que contient srv-linux et quelle est son adresse ?",
+    "expect": [
+      "lab.yaml",
+      "docs/briques/05-serveur-mcp.md"
+    ]
+  },
+  {
+    "q": "quelles sont les exigences EX-01 à EX-08 ?",
+    "expect": [
+      "docs/dat/dat.md"
+    ]
+  },
+  {
+    "q": "comment est découpé le corpus pour la recherche ?",
+    "expect": [
+      "docs/briques/07-rag-mcp.md"
+    ]
+  }
+]

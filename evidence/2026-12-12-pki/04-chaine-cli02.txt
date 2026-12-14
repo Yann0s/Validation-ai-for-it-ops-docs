@@ -1,0 +1,16 @@
+telecharges
+racines_presentes=1 thumb=4DC59B99CB3604DD41E91662902CA29439778854
+thumb_ica=4713718946BDA2E6DDA46A508721A0763965C8A9
+cdp=[1]Point de distribution de la liste de r�vocation des certificats : Nom du point de distribution :Nom complet:URL=http://pki.aiitops.local/crl/AIITOPS-Root-CA.crl
+chaine=True
+  CN=AIITOPS-Issuing-CA, DC=aiitops, DC=local
+  CN=AIITOPS-Root-CA
+  V�rifi� "Certificat (0)" Heure�: 0 4dc59b99cb3604dd41e91662902ca29439778854
+    [0.0] http://pki.aiitops.local/certs/SRV-PKI-RCA_AIITOPS-Root-CA.crt
+  V�rifi� "Liste de r�vocation des certificats de base (02)" Heure�: 0 142e6157e29bfb29d7f4396bbe2ffb91b47c10a4
+    [0.0] http://pki.aiitops.local/crl/AIITOPS-Root-CA.crl
+    CRL: 142e6157e29bfb29d7f4396bbe2ffb91b47c10a4
+Strat�gies d��missions v�rifi�es: Aucun
+Strat�gies d�application v�rifi�es: Tous
+V�rification de r�vocation du certificat feuille r�ussie
+   ception

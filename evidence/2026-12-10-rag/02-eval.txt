@@ -1,0 +1,25 @@
+# Évaluation recall@5 — exit 0
+# 2026-12-10T10:42:31
+
+01 ok   comment promouvoir un second contrôleur de domaine ?
+02 ok   quelle commande crée la forêt aiitops.local ?
+03 ok   pourquoi les URL de CRL doivent-elles être en HTTP ?
+04 ok   quel template de certificat pour un serveur web ?
+05 ok   comment vérifier la réplication entre les deux contrôleurs ?
+06 ok   quelles sont les deux adresses d'une maquette Dockur ?
+07 ok   quelle est la taille et l'occupation de /vm-gold ?
+08 ok   quels outils MCP expose le serveur documentaire ?
+09 ok   l'agent peut-il écrire dans Active Directory sans approbation ?
+10 ok   comment le journal des prompts est-il produit ?
+11 ok   quel modèle d'embedding est utilisé et pourquoi ?
+12 ok   quelle base de données porte l'index documentaire ?
+13 ok   que se passe-t-il si une page est marquée verified sans preuve ?
+14 ok   quels sont les trois verbes de labctl ?
+15 ok   quel incident a été constaté sur le dépôt public des démos ?
+16 ok   quelles décisions ont été validées le 9 décembre ?
+17 ok   pourquoi Quartz plutôt que MkDocs ?
+18 ok   que contient srv-lnx01 et quelle est son adresse ?
+19 ok   quelles sont les exigences EX-01 à EX-08 ?
+20 ok   comment est découpé le corpus pour la recherche ?
+
+recall@5 = 1.00  (20/20)

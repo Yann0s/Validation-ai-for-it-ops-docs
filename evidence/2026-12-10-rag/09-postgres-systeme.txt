@@ -1,0 +1,30 @@
+# Pile packagée : cluster, écoute, extension, données — exit 0
+# 2026-12-10T11:08:27
+
+## cluster
+Ver Cluster Port Status Owner    Data directory              Log file
+18  main    5432 online postgres /var/lib/postgresql/18/main /var/log/postgresql/postgresql-18-main.log
+
+## écoute TCP
+LISTEN 0      200                                127.0.0.1:5432       0.0.0.0:*   
+LISTEN 0      200                                    [::1]:5432          [::]:*   
+
+## version
+PostgreSQL 18.7 (Ubuntu 18.7-0ubuntu0.26.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, 64-bit
+
+## extensions
+plpgsql|1.0
+vector|0.8.1
+
+## données
+156|26|156
+
+## index de chunk
+chunk_embedding_idx|1256 kB
+chunk_path_idx|16 kB
+chunk_pkey|16 kB
+chunk_sha_key|40 kB
+chunk_tsv_idx|248 kB
+
+## instance portative (doit être arrêtée)
+pg_ctl: no server running

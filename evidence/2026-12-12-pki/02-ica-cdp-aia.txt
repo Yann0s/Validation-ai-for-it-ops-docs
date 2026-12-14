@@ -1,0 +1,17 @@
+Certificat de l'autorité émettrice — ré-émis le 12/12 après renommage de la racine
+subject=DC=local, DC=aiitops, CN=AIITOPS-Issuing-CA
+issuer=CN=AIITOPS-Root-CA
+serial=1800000005EC278C8A292B534D000000000005
+notBefore=Dec 12 07:27:47 2026 GMT
+notAfter=Dec 12 07:37:47 2027 GMT
+sha256 Fingerprint=D4:33:FF:E1:15:96:9C:AF:16:B5:1E:91:D7:66:9C:9D:B5:6B:2E:1E:6D:1C:BF:89:4D:6E:C1:F0:7A:3F:17:02
+--- extensions
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://pki.aiitops.local/crl/AIITOPS-Root-CA.crl
+
+            Authority Information Access: 
+                CA Issuers - URI:http://pki.aiitops.local/certs/SRV-PKI-RCA_AIITOPS-Root-CA.crt
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        87:69:a5:90:ed:c4:d4:da:57:01:1f:e8:b4:32:45:14:c8:15:

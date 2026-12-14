@@ -1,0 +1,9 @@
+# Postgres — version, schéma, index, statistiques — exit 0
+# 2026-12-10T10:50:20
+
+PostgreSQL 18.7 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+colonnes chunk : id:bigint, path:text, heading_path:text, anchor:text, visibility:text, status:text, sha:text, body:text, embedding:USER-DEFINED, updated_at:timestamp with time zone, tsv:tsvector
+index : chunk_pkey, chunk_sha_key, chunk_path_idx, chunk_tsv_idx, chunk_embedding_idx
+stats : {'chunks': 156, 'pages': 26, 'missing_embedding': 0, 'updated_at': datetime.datetime(2026, 12, 10, 10, 50, 21, 82226, tzinfo=zoneinfo.ZoneInfo(key='Europe/Paris'))}
+dernière ingestion : {'id': 9, 'started_at': datetime.datetime(2026, 12, 10, 10, 50, 21, 576485, tzinfo=zoneinfo.ZoneInfo(key='Europe/Paris')), 'commit_sha': 'f12f414', 'chunks_seen': 156, 'chunks_new': 4, 'chunks_del': 4, 'status': 'ok'}
+port : 5433

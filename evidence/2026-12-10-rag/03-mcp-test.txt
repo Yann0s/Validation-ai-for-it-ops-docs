@@ -1,0 +1,68 @@
+# Séquence MCP complète — exit 0
+# 2026-12-10T10:42:31
+
+#1 serveur : ai-for-it-ops-docs protocole 2024-11-05
+#2 outils : docs_search, docs_get, docs_links, docs_adr, docs_status
+
+#3 
+[
+  {
+    "path": "docs/briques/03-dc2-replication.md",
+    "heading_path": "Second contrôleur, réplication et DHCP > Procédure",
+    "anchor": "procedure",
+    "citation": "docs/briques/03-dc2-replication.md#procedure",
+    "visibility": "private",
+    "status": "wip",
+    "score": 0.016393,
+    "origins": [
+      "vector"
+    ],
+    "degraded": false,
+    "snippet": "```\nInstall-ADDSDomainController -DomainName aiitops.local `\n  -InstallDns -Credential (Get-Credential) -Force\n```\n\nAprès redémarrage :\n\n```\nrepadmin /replsummary\nrepadmin /showrepl\nnetdom query fsmo\n```\n\nPuis test de bascule : transfert d'un rôle FSMO vers `SRV-DC2`, vérification, retour."
+  },
+  {
+    "path": "docs/briques/03-dc2-replication.md",
+    "heading_path": "Second contrôleur, réplication et DHCP > Objectif",
+    "anchor": "objectif",
+    "citation": "docs/briques/03-dc2-replication.md#objectif",
+  
+
+#4 
+[
+  {
+    "path": "docs/briques/02-ad-ds.md",
+    "heading_path": "AD DS — forêt aiitops.local, DNS, FSMO > Procédure",
+    "anchor": "procedure",
+    "citation": "docs/briques/02-ad-ds.md#procedure",
+    "visibility": "private",
+    "status": "done",
+    "score": 0.032787,
+    "origins": [
+      "bm25",
+      "vector"
+    ],
+    "degraded": false,
+    "snippet": "```\nInstall-ADDSForest -DomainName aiitops.local -InstallDns `\n  -DomainNetbiosName AIITOPS -ForestMode WinThreshold -DomainMode WinThreshold `\n  -SafeModeAdministratorPassword (Read-Host -AsSecureString) -Force\n```\n\nPuis, sur le serveur : vérification DNS (`Resolve-DnsName aiitops.local`), détenteurs FSMO\n(`netdom query fsmo`), et création des OU et des comptes depuis le seed."
+  },
+  {
+    "path": "docs/briques/07-rag-mcp.md",
+    "heading_path": "RAG documentaire — indexation, recherche hybride, MCP > Checklist de val
+
+#5 
+{
+  "commit_depot": "26aac9b",
+  "commit_indexe": "26aac9b",
+  "chunks": 149,
+  "pages": 25,
+  "sans_vecteur": 0,
+  "derniere_ingestion_age_s": 11,
+  "retard": false
+}
+
+#6 
+[
+  {
+    "path": "docs/adr/ADR-005-pki-http.md",
+    "title": "ADR-005 — CRL et AIA en HTTP, pas en LDAP"
+  }
+]

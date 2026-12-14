@@ -1,0 +1,8 @@
+# Indexation incrémentale — exit 0
+# 2026-12-10T10:50:20
+
+26 pages · 156 chunks · 4 à indexer
+indexés    : 4
+supprimés  : 4
+en base    : 156 chunks, 26 pages, 0 sans vecteur
+embeddings : openai/text-embedding-3-small, 1093 tokens, 0.00002186 $, 1 lot(s)

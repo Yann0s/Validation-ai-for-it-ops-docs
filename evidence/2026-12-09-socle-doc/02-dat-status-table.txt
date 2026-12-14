@@ -1,0 +1,16 @@
+# doc-status.py --table — exit 0
+# 2026-12-09T18:42:48
+
+| # | Brique | Statut | Dépend de | Vérifié le | Preuves |
+|---|---|---|---|---|---|
+| 00 | [Socle documentaire — dépôt, schéma, site, journal](/briques/00-socle-documentaire) | `wip` | — | — | 1 |
+| 01 | [Socle lab — KVM, Docker, Dockur, réseau macvlan](/briques/01-socle-lab) | `done` | 00-socle-documentaire | — | 0 |
+| 02 | [AD DS — forêt aiitops.local, DNS, FSMO](/briques/02-ad-ds) | `done` | 01-socle-lab | — | 0 |
+| 03 | [Second contrôleur, réplication et DHCP](/briques/03-dc2-replication) | `wip` | 02-ad-ds | — | 0 |
+| 04 | [PKI — autorité de certification AD CS](/briques/04-pki-adcs) | `spec` | 03-dc2-replication | — | 0 |
+| 05 | [Serveur Linux MCP — surface d'outils AD / DNS / DHCP / PKI](/briques/05-serveur-mcp) | `wip` | 04-pki-adcs | — | 0 |
+| 06 | [Postgres — base du RAG et inventaire](/briques/06-postgres) | `spec` | 00-socle-documentaire | — | 0 |
+| 07 | [RAG documentaire — indexation, recherche hybride, MCP](/briques/07-rag-mcp) | `spec` | 06-postgres | — | 0 |
+| 08 | [Pilotage Hermes — Desktop sur le Mac, Agent sur le VPS](/briques/08-pilotage-hermes) | `wip` | 05-serveur-mcp, 07-rag-mcp | — | 0 |
+| 09 | [Automatisation Dockur — lab.yaml, labctl, idempotence](/briques/09-automatisation-dockur) | `spec` | 01-socle-lab, 08-pilotage-hermes | — | 0 |
+

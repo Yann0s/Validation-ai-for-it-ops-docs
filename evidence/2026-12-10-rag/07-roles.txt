@@ -1,0 +1,17 @@
+# Rôles et moindre privilège — exit 1
+# 2026-12-10T11:08:27
+
+## rôles
+rag_ro|t|f
+rag_rw|t|f
+
+## droits de rag_ro sur chunk
+SELECT
+
+## lecture avec rag_ro
+SET
+156
+
+## écriture avec rag_ro (doit être refusée)
+SET
+ERROR:  permission denied for table ingest_run

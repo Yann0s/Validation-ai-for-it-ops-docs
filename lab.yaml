@@ -1,0 +1,76 @@
+# Source unique de l'état réel du lab.
+# Toute adresse IP ou toute taille écrite ailleurs qu'ici est un bug (brique 09).
+# Les valeurs marquées "à documenter" sont inconnues, pas nulles : ne pas les inventer.
+
+meta:
+  updated: "2026-12-09"
+  domain: aiitops.local
+  netbios: AIITOPS
+  network: 10.0.0.0/24
+  gateway: 10.0.0.250
+  source: "ETAT.md du 2026-11-27 (faits vérifiés) + inventaire docker du 2026-12-09"
+
+hosts:
+  srv-linux:
+    tailnet: lab-tailnet-ip
+    role: kvm
+    user: yannos
+    cpus: 12
+    ram_gb: 125
+    ram_available_gb: 79
+    storage: /vm-gold
+    storage_total_gb: 636
+    storage_free_gb: 27   # 96 % occupé au 2026-12-09 : bloque toute nouvelle maquette
+    services: [docker, dockur, "xorg:0", obs]
+  vps:
+    tailnet: vps-tailnet-ip
+    role: vps
+    cpus: 4
+    ram_gb: 7
+    disk_free_gb: 115
+    services: [hermes-agent, postgres, rag-mcp, quartz-private]
+
+vms:
+  ad-controller:
+    role: dc-primary
+    version: "2022"
+    language: French
+    region: fr-FR
+    keyboard: fr
+    container: 10.0.0.192.10.0.0.240 guest: 10.0.0.10.0.0.0.0.241: 8G
+    cpus: 4
+    disk: 80G
+    oem: docker/oem-ad-controller
+    notes: "PDC, tous les FSMO. Tunnel VNC : -L 5901:<container>:5900."
+  ad-controller-2:
+    role: dc-secondary
+    version: "2022"
+    container: 10.0.0.10.0.0.210.0.0.24410.0.0.10.0.0.245
+ 10.0.0.245          # à documenter
+    cpus: null           # à documenter
+    disk: 80G
+    disk_fmt: qcow2
+    oem: docker/oem-ad-controller-2
+    notes: "Promu à l'antenne (install-addsdomaincontroller), DNS installé. VNC : -L 5903:<container>:5900."
+  win-client-1:
+    role: client
+    version: "11"
+    container: 10.0.0.10.0.0.243
+    g10.0.0.24392.168.10.242
+    ram: 10.0.0.242ull           # à documenter
+    disk: null           # à documenter
+    oem: docker/oem-cli01
+  win-client-2:
+    role: client
+    version: "11"        # à confirmer
+    container: 10.0.0.10.0.0.246
+    guest: nu10.0.0.246adressage invité à documenter
+  srv-linux:
+    role: mcp
+    image: qemux/qemu    # VM QEMU conteneurisée, pas Dockur
+    container: 10.0.0.10.0.0.248
+    guest: null  10.0.0.248ssage interne et surface d'outils à documenter (brique 05)
+
+secrets:
+  lab_credentials: seed/ad_seed.json   # hors dépôt de documentation
+  policy: "aucune valeur en clair dans un fichier versionné ; .env non suivi"

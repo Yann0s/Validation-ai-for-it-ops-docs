@@ -1,0 +1,10 @@
+err: False
+--- publication RootCA
+DecodeFile a renvoyé Le chemin d’accès spécifié est introuvable. 0x80070003 (WIN32: 3 ERROR_PATH_NOT_FOUND) DecodeFile a renvoyé Le chemin d’accès spécifié est 
+--- publication NTAuthCA
+DecodeFile a renvoyé Le chemin d’accès spécifié est introuvable. 0x80070003 (WIN32: 3 ERROR_PATH_NOT_FOUND) DecodeFile a renvoyé Le chemin d’accès spécifié est 
+--- verification AD
+conteneurs=CN=AIA,CN=CDP,CN=Certificate Templates,CN=Certification Authorities,CN=Enrollment Services,CN=KRA,CN=NTAuthCertificates,CN=OID
+CAs=CN=AIITOPS-Root-CA
+ntauth_entrees=7
+ca_entreprise=CN=AIITOPS-Issuing-CA

@@ -1,0 +1,21 @@
+# pgvector 0.8.1 sur Postgres 18.7 portable — installation sans root
+# 2026-12-10T10:49:34
+
+## provenance
+apt-get download postgresql-18-pgvector       (0.8.1-2ubuntu0.1, 263 Ko)
+dpkg-deb -x → usr/lib/postgresql/18/lib/vector.so + usr/share/postgresql/18/extension/vector*
+copiés dans ~/opt/pg18/lib/postgresql/ et ~/opt/pg18/share/postgresql/extension/
+
+## migration de la colonne
+alter table chunk alter column embedding type vector(1536) using embedding::vector;   -- 149 lignes, 0,1 s
+create index chunk_embedding_idx on chunk using hnsw (embedding vector_cosine_ops);
+
+## vérification
+extension : {'extname': 'vector', 'extversion': '0.8.1'}
+type colonne : {'data_type': 'USER-DEFINED', 'udt_name': 'vector'}
+index : ['chunk_pkey', 'chunk_sha_key', 'chunk_path_idx', 'chunk_tsv_idx', 'chunk_embedding_idx']
+taille index HNSW : 1208 kB
+dimensions du vecteur : 1536
+psycopg renvoie la colonne comme : str
+plan (seqscan désactivé) : Limit |   ->  Index Scan using chunk_embedding_idx on chunk |         Order By: (embedding <=> $1::vector)  [littéral tronqué à la main]
+similarité max : 1.0000

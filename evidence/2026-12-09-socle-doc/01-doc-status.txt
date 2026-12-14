@@ -1,0 +1,5 @@
+# doc-status.py --check — exit 0
+# 2026-12-09T18:42:48
+
+21 pages, 0 erreur(s), 0 avertissement(s)
+

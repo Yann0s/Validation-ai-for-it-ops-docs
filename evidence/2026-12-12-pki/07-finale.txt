@@ -1,0 +1,7 @@
+err: False
+ping=False
+port5985=False
+port22=False
+--- la PKI reste servie
+crl_racine=200/712
+crl_ica=200/763

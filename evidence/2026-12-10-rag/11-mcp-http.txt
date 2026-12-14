@@ -1,0 +1,32 @@
+## unité systemd (fichier versionné, lié dans ~/.config)
+lrwxrwxrwx 1 hermes hermes 63 Dec 10 11:24 /home/hermes/.config/systemd/user/docs-mcp.service -> /home/hermes/ai-for-it-ops-docs/deploy/systemd/docs-mcp.service
+enabled
+● docs-mcp.service - MCP documentaire AI for IT & OPS (HTTP, tailnet)
+     Loaded: loaded (/home/hermes/.config/systemd/user/docs-mcp.service; enabled; preset: enabled)
+     Active: active (running) since Thu 2026-12-10 11:24:25 CET; 8s ago
+ Invocation: a643c8bccf7449e585b5cd3f75c69a2a
+       Docs: file:///home/hermes/ai-for-it-ops-docs/rag/README.md
+    Process: 145893 ExecStartPre=/usr/bin/pg_isready -h 127.0.0.1 -p 5432 -t 30 (code=exited, status=0/SUCCESS)
+   Main PID: 145897 (python)
+      Tasks: 1 (limit: 7955)
+     Memory: 23.6M (peak: 24.4M)
+        CPU: 416ms
+linger : Linger=yes
+
+## authentification
+  sans jeton  /health → HTTP 401
+  avec jeton  /health → {"status": "ok", "chunks": 163}
+  depuis ubu1 (tailnet) → HTTP 401
+
+## client MCP officiel (SDK mcp 2.3.0, transport streamable HTTP)
+serveur : ai-for-it-ops-docs · protocole 2024-11-05
+outils  : ['docs_search', 'docs_get', 'docs_links', 'docs_adr', 'docs_status']
+   docs/briques/03-dc2-replication.md#objectif | 0.016393 | ['vector']
+   docs/briques/03-dc2-replication.md#preuves | 0.016129 | ['vector']
+
+## journal du service (dernières lignes)
+Dec 10 11:24:33 ryna07 mcp_ro.sh[145897]: 100.109.58.79 "GET /health HTTP/1.1" 401 -
+Dec 10 11:24:35 ryna07 mcp_ro.sh[145897]: 100.86.98.63 "POST /mcp HTTP/1.1" 200 -
+Dec 10 11:24:35 ryna07 mcp_ro.sh[145897]: 100.86.98.63 "POST /mcp HTTP/1.1" 202 -
+Dec 10 11:24:35 ryna07 mcp_ro.sh[145897]: 100.86.98.63 "POST /mcp HTTP/1.1" 200 -
+Dec 10 11:24:35 ryna07 mcp_ro.sh[145897]: 100.86.98.63 "POST /mcp HTTP/1.1" 200 -

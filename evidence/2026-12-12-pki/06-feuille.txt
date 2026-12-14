@@ -1,0 +1,15 @@
+Certificat feuille émis par l'ICA (test.pki.aiitops.local)
+subject=O=AIITOPS Lab, CN=test.pki.aiitops.local
+issuer=DC=local, DC=aiitops, CN=AIITOPS-Issuing-CA
+notBefore=Dec 12 07:55:46 2026 GMT
+notAfter=Dec 12 07:37:47 2027 GMT
+sha256 Fingerprint=CB:0B:AD:37:D6:94:99:56:FF:CD:EA:5C:5A:30:54:76:23:99:A3:26:71:D2:2D:50:82:7C:78:13:74:A5:62:BB
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://pki.aiitops.local/crl/AIITOPS-Issuing-CA.crl
+
+            Authority Information Access: 
+                CA Issuers - URI:http://pki.aiitops.local/certs/SRV-PKI-ICA.aiitops.local_AIITOPS-Issuing-CA.crt
+            1.3.6.1.4.1.311.20.2: 
+                ...W.e.b.S.e.r.v.e.r
+            X509v3 Key Usage: critical

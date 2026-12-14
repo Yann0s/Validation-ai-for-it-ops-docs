@@ -1,0 +1,18 @@
+[Unit]
+Description=MCP documentaire AI for IT & OPS (HTTP, tailnet)
+Documentation=file:///home/hermes/ai-for-it-ops-docs/rag/README.md
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+# attend que Postgres réponde : au boot, le cluster système peut démarrer après nous
+ExecStartPre=/usr/bin/pg_isready -h 127.0.0.1 -p 5432 -t 30
+ExecStart=/home/hermes/ai-for-it-ops-docs/rag/mcp_ro.sh --http --host 100.86.98.63 --port 8765
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=default.target

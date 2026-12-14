@@ -1,0 +1,37 @@
+# Quartz 5.5.0 — build privé puis build public
+# 2026-12-09T18:45:38
+
+## build privé (exit 0)
+
+ Quartz v5.5.0  de7522d
+
+Cleaned output directory `/home/hermes/ai-for-it-ops-docs/site/public` in 58ms
+Found 21 input files from `/home/hermes/ai-for-it-ops-docs/docs` in 30ms
+Parsing input files using 1 threads
+Parsed 21 Markdown files in 946ms
+Filtered out 0 files in 184μs
+Emitting files
+Emitted 219 files to `/home/hermes/ai-for-it-ops-docs/site/public` in 3s
+Done processing 21 files in 4s
+npm notice run @jackyzha0/quartz@5.5.0 npx
+npm notice run 'quartz' build -d /home/hermes/ai-for-it-ops-docs/docs -o /home/hermes/ai-for-it-ops-docs/site/public
+
+
+## build public (exit 0)
+
+ Quartz v5.5.0  de7522d
+
+Cleaned output directory `/home/hermes/ai-for-it-ops-docs/site/public-public` in 10ms
+Found 21 input files from `/home/hermes/ai-for-it-ops-docs/docs` in 36ms
+Parsing input files using 1 threads
+Parsed 21 Markdown files in 982ms
+Filtered out 19 files in 381μs
+Emitting files
+Emitted 171 files to `/home/hermes/ai-for-it-ops-docs/site/public-public` in 1s
+Done processing 21 files in 2s
+
+ℹ [links] 7 links in 2 pages point to pages that are not on the site (7 to pages removed by a filter, e.g. drafts): briques/00-socle-documentaire → adr/adr-001-docs-as-code (removed by filter ExplicitPublish), briques/00-socle-documentaire → adr/adr-002-depot-unique (removed by filter ExplicitPublish), briques/00-socle-documentaire → adr/adr-003-quartz (removed by filter ExplicitPublish)
+      → Run with --verbose to list them all. Links to notes you haven't written yet are expected.
+npm notice run @jackyzha0/quartz@5.5.0 npx
+npm notice run 'quartz' build -d /home/hermes/ai-for-it-ops-docs/docs -o /home/hermes/ai-for-it-ops-docs/site/public-public
+

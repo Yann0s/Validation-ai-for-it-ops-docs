@@ -1,0 +1,5 @@
+# journal-export.py --check — exit 0
+# 2026-12-09T18:42:49
+
+0 fichier(s) à problème
+

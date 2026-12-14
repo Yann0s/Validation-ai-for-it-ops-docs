@@ -1,0 +1,14 @@
+# Sauvegarde et test de restauration réel — 2026-12-10T11:08:27
+# backup exit 0 · restore_test exit 0
+
+## rag/backup.sh
+2026-12-10T11:08:29+01:00  /home/hermes/backups/pg/docs-20261210T110828.dump  1.1M  (3 archives)
+
+## rag/restore_test.sh
+sauvegarde      : docs-20261210T110828.dump
+durée restaure  : 336 ms
+chunks          : 156
+vecteurs        : 156 (dimensions 1536)
+requête voisine : 3 résultats
+RESTAURATION OK
+NOTICE:  database "docs_restore_test" does not exist, skipping

@@ -1,0 +1,38 @@
+## hermes mcp ls
+
+  MCP Servers:
+
+  Name             Transport                      Tools        Status    
+  ──────────────── ────────────────────────────── ──────────── ──────────
+  docs             /home/hermes/ai-for-it-op...   all          ✓ enabled
+
+
+## hermes mcp test docs
+
+  Testing 'docs'...
+  Transport: stdio → /home/hermes/ai-for-it-ops-docs/rag/mcp_ro.sh
+  Auth: none
+  ✓ Connected (2284ms)
+  ✓ Tools discovered: 5
+
+    docs_search                          Recherche hybride dans la documentation du lab et de la...
+    docs_get                             Renvoie le markdown complet d'une page, tel qu'il est s...
+    docs_links                           Liste les liens [[wikilinks]] sortants d'une page, avec...
+    docs_adr                             Liste les décisions d'architecture (ADR), filtrables pa...
+    docs_status                          Fraîcheur de l'index : commit indexé, nombre de chunks,...
+
+## interrogation par un agent Hermes neuf (processus séparé)
+Commande : rag/backup.sh, qui fait un pg_dump -Fc (rotation de 14 archives dans ~/backups/pg/).Heure planifiée : 03:15, tous les jours.
+
+Chemin de la page : docs/briques/06-postgres.md#sauvegarde
+(aussi mentionné dans docs/dat/dat.md#7-donnees, qui ne donne que « quotidien » sans l'heure)
+
+Note : la même page signale que la sauvegarde n'a de valeur qu'avec le test de restauration associé (rag/restore_test.sh, restauration réelle mesurée à 336 ms).
+────────────────────────────────────────
+
+Resume this session with:
+  hermes --resume local-bf0866c37d98bebb05407b4d36540a531f535dc0099c6c5c352bd536045a4ba6
+
+Session:        local-bf0866c37d98bebb05407b4d36540a531f535dc0099c6c5c352bd536045a4ba6
+Duration:       11s
+Messages:       10 (1 user, 8 tool calls)

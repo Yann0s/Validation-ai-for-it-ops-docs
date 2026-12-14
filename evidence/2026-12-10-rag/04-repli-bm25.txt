@@ -1,0 +1,7 @@
+# Repli quand l'API d'embedding échoue (clé invalide) — exit 0
+# 2026-12-10T10:41:58
+
+degraded = {True}
+0.0164  docs/briques/03-dc2-replication.md  origins=['bm25']
+0.0161  docs/briques/03-dc2-replication.md  origins=['bm25']
+[rag] embeddings indisponibles, repli BM25 : HTTPError
