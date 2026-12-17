@@ -1,0 +1,13 @@
+{
+  "name": "ai-for-it-ops-docs",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "quartz build --config quartz.config.public.yaml",
+    "install-plugins": "quartz plugins install @quartz-community/explicit-publish @quartz-community/og-image @quartz-community/favicon"
+  },
+  "dependencies": {
+    "quartz": "^5.5.0"
+  }
+}
