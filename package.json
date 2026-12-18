@@ -8,6 +8,6 @@
     "install-plugins": "quartz plugins install @quartz-community/explicit-publish @quartz-community/og-image @quartz-community/favicon"
   },
   "dependencies": {
-    "quartz": "^5.5.0"
+    "quartz": "git+https://github.com/jackyzha0/quartz.git#v5.5.0"
   }
 }
