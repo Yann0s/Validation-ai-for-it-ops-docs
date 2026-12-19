@@ -7,7 +7,7 @@ configuration:
   prefetch: viewport
   analytics: null
   locale: fr-FR
-  baseUrl: ryna07.tail5243b2.ts.net:8111
+  baseUrl: yann0s.github.io/Validation-ai-for-it-ops-docs
   ignorePatterns:
     - .obsidian
     - templates

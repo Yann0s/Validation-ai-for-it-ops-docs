@@ -2,67 +2,67 @@
 <rss version="2.0">
     <channel>
       <title>AI for IT &amp; OPS — documentation</title>
-      <link>https://ryna07.tail5243b2.ts.net:8111</link>
+      <link>https://yann0s.github.io/Validation-ai-for-it-ops-docs</link>
       <description>Les dernières 10 notes on AI for IT &amp; OPS — documentation</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
     <title>ADR-001 — La documentation est du code</title>
-    <link>https://ryna07.tail5243b2.ts.net:8111/adr/adr-001-docs-as-code</link>
-    <guid>https://ryna07.tail5243b2.ts.net:8111/adr/adr-001-docs-as-code</guid>
+    <link>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-001-docs-as-code</link>
+    <guid>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-001-docs-as-code</guid>
     <description><![CDATA[ ADR-001 — La documentation est du code Contexte Deux projets, un corpus : un lab d’infrastructure qui change à chaque brique, et une chaîne YouTube qui en tire des épisodes. ]]></description>
     <pubDate>Fri, 11 Dec 2026 23:00:00 GMT</pubDate>
   </item><item>
     <title>ADR-002 — Un dépôt, deux sorties</title>
-    <link>https://ryna07.tail5243b2.ts.net:8111/adr/adr-002-depot-unique</link>
-    <guid>https://ryna07.tail5243b2.ts.net:8111/adr/adr-002-depot-unique</guid>
+    <link>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-002-depot-unique</link>
+    <guid>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-002-depot-unique</guid>
     <description><![CDATA[ ADR-002 — Un dépôt, deux sorties Contexte Le corpus contient à la fois de la matière publiable (méthode, parcours d’apprentissage, principes) et des éléments qui ne doivent pas sortir (adressage du lab, chemins internes, extraits de journal). ]]></description>
     <pubDate>Fri, 11 Dec 2026 23:00:00 GMT</pubDate>
   </item><item>
     <title>ADR-003 — Quartz pour le web, Obsidian pour l&#039;édition</title>
-    <link>https://ryna07.tail5243b2.ts.net:8111/adr/adr-003-quartz</link>
-    <guid>https://ryna07.tail5243b2.ts.net:8111/adr/adr-003-quartz</guid>
+    <link>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-003-quartz</link>
+    <guid>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-003-quartz</guid>
     <description><![CDATA[ ADR-003 — Quartz pour le web, Obsidian pour l’édition Contexte Le corpus est écrit pendant qu’on manipule des machines : il faut un éditeur qui ouvre vite, travaille hors ligne et gère les liens internes. ]]></description>
     <pubDate>Fri, 11 Dec 2026 23:00:00 GMT</pubDate>
   </item><item>
     <title>ADR-006 — Le journal des prompts est un export, pas une saisie</title>
-    <link>https://ryna07.tail5243b2.ts.net:8111/adr/adr-006-journal-automatique</link>
-    <guid>https://ryna07.tail5243b2.ts.net:8111/adr/adr-006-journal-automatique</guid>
+    <link>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-006-journal-automatique</link>
+    <guid>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-006-journal-automatique</guid>
     <description><![CDATA[ ADR-006 — Le journal des prompts est un export, pas une saisie Contexte « Reproductible depuis le dépôt » est l’argument central du projet. ]]></description>
     <pubDate>Fri, 11 Dec 2026 23:00:00 GMT</pubDate>
   </item><item>
     <title>Second contrôleur et réplication</title>
-    <link>https://ryna07.tail5243b2.ts.net:8111/briques/03-dc2-replication</link>
-    <guid>https://ryna07.tail5243b2.ts.net:8111/briques/03-dc2-replication</guid>
-    <description><![CDATA[ 03 · Second contrôleur, réplication SRV-DC2 (conteneur 192.168.10.244, invité 192.168.10.245), promu contrôleur de domaine, réplication vérifiée dans les deux sens. ]]></description>
+    <link>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/03-dc2-replication</link>
+    <guid>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/03-dc2-replication</guid>
+    <description><![CDATA[ 03 · Second contrôleur, réplication SRV-DC2 (conteneur 10.10.10.244, invité 10.10.10.245), promu contrôleur de domaine, réplication vérifiée dans les deux sens. ]]></description>
     <pubDate>Fri, 11 Dec 2026 23:00:00 GMT</pubDate>
   </item><item>
     <title>PKI — autorité de certification AD CS</title>
-    <link>https://ryna07.tail5243b2.ts.net:8111/briques/04-pki-adcs</link>
-    <guid>https://ryna07.tail5243b2.ts.net:8111/briques/04-pki-adcs</guid>
+    <link>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/04-pki-adcs</link>
+    <guid>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/04-pki-adcs</guid>
     <description><![CDATA[ 04 · PKI AD CS Exécuté et vérifié le 12/12/2026. Cette page décrit ce qui tourne réellement, pas une cible. ]]></description>
     <pubDate>Fri, 11 Dec 2026 23:00:00 GMT</pubDate>
   </item><item>
     <title>DAT — architecture technique du lab et de la chaîne</title>
-    <link>https://ryna07.tail5243b2.ts.net:8111/dat/</link>
-    <guid>https://ryna07.tail5243b2.ts.net:8111/dat/</guid>
+    <link>https://yann0s.github.io/Validation-ai-for-it-ops-docs/dat/</link>
+    <guid>https://yann0s.github.io/Validation-ai-for-it-ops-docs/dat/</guid>
     <description><![CDATA[ Document d’architecture technique Version : v0.4 (socle documentaire, Postgres et RAG en service, PKI AD CS vérifiée et racine hors ligne, annuaire à deux contrôleurs rétabli) Portée : lab de maquettes Windows Server / Active Directory piloté par agents MCP, et chaîne YouTube « AI for IT &amp; OPS »... ]]></description>
     <pubDate>Fri, 11 Dec 2026 23:00:00 GMT</pubDate>
   </item><item>
     <title>ADR-009 — Similarité exacte sur real[] tant que pgvector est indisponible</title>
-    <link>https://ryna07.tail5243b2.ts.net:8111/adr/adr-009-similarite-exacte</link>
-    <guid>https://ryna07.tail5243b2.ts.net:8111/adr/adr-009-similarite-exacte</guid>
+    <link>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-009-similarite-exacte</link>
+    <guid>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-009-similarite-exacte</guid>
     <description><![CDATA[ ADR-009 — Similarité exacte sur real[] tant que pgvector est indisponible Remplacé le 10/12 par ADR-010-pgvector-sans-root : pgvector s’installe sans root, en extrayant le paquet Ubuntu. ]]></description>
     <pubDate>Wed, 09 Dec 2026 23:00:00 GMT</pubDate>
   </item><item>
     <title>ADR-010 — pgvector installé sans root, depuis le paquet Ubuntu extrait</title>
-    <link>https://ryna07.tail5243b2.ts.net:8111/adr/adr-010-pgvector-sans-root</link>
-    <guid>https://ryna07.tail5243b2.ts.net:8111/adr/adr-010-pgvector-sans-root</guid>
+    <link>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-010-pgvector-sans-root</link>
+    <guid>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-010-pgvector-sans-root</guid>
     <description><![CDATA[ ADR-010 — pgvector sans root, depuis le paquet Ubuntu extrait Remplacé le 10/12 par ADR-011-postgres-package : le mot de passe sudo ayant été fourni, la pile packagée remplace l’extraction manuelle. ]]></description>
     <pubDate>Wed, 09 Dec 2026 23:00:00 GMT</pubDate>
   </item><item>
     <title>ADR-011 — Bascule sur PostgreSQL packagé dès que sudo est disponible</title>
-    <link>https://ryna07.tail5243b2.ts.net:8111/adr/adr-011-postgres-package</link>
-    <guid>https://ryna07.tail5243b2.ts.net:8111/adr/adr-011-postgres-package</guid>
+    <link>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-011-postgres-package</link>
+    <guid>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-011-postgres-package</guid>
     <description><![CDATA[ ADR-011 — Bascule sur PostgreSQL packagé Remplace ADR-010-pgvector-sans-root : l’extraction d’un .deb était un contournement, pas une cible. ]]></description>
     <pubDate>Wed, 09 Dec 2026 23:00:00 GMT</pubDate>
   </item>

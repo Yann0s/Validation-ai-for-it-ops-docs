@@ -1,85 +1,85 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/adr/adr-001-docs-as-code</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-001-docs-as-code</loc>
     <lastmod>2026-12-11T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/adr/adr-002-depot-unique</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-002-depot-unique</loc>
     <lastmod>2026-12-11T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/adr/adr-003-quartz</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-003-quartz</loc>
     <lastmod>2026-12-11T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/adr/adr-004-adressage-dockur</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-004-adressage-dockur</loc>
     <lastmod>2026-12-08T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/adr/adr-005-pki-http</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-005-pki-http</loc>
     <lastmod>2026-12-08T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/adr/adr-006-journal-automatique</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-006-journal-automatique</loc>
     <lastmod>2026-12-11T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/adr/adr-007-postgres-pgvector</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-007-postgres-pgvector</loc>
     <lastmod>2026-12-08T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/adr/adr-008-embeddings-api</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-008-embeddings-api</loc>
     <lastmod>2026-12-08T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/adr/adr-009-similarite-exacte</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-009-similarite-exacte</loc>
     <lastmod>2026-12-09T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/adr/adr-010-pgvector-sans-root</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-010-pgvector-sans-root</loc>
     <lastmod>2026-12-09T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/adr/adr-011-postgres-package</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-011-postgres-package</loc>
     <lastmod>2026-12-09T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/adr/adr-012-mcp-http-partage</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/adr-012-mcp-http-partage</loc>
     <lastmod>2026-12-09T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/briques/00-socle-documentaire</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/00-socle-documentaire</loc>
     <lastmod>2026-12-08T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/briques/01-socle-lab</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/01-socle-lab</loc>
     <lastmod>2026-12-08T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/briques/02-ad-ds</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/02-ad-ds</loc>
     <lastmod>2026-12-08T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/briques/03-dc2-replication</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/03-dc2-replication</loc>
     <lastmod>2026-12-11T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/briques/04-pki-adcs</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/04-pki-adcs</loc>
     <lastmod>2026-12-11T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/briques/05-serveur-mcp</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/05-serveur-mcp</loc>
     <lastmod>2026-12-08T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/briques/06-postgres</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/06-postgres</loc>
     <lastmod>2026-12-09T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/briques/07-rag-mcp</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/07-rag-mcp</loc>
     <lastmod>2026-12-09T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/briques/08-pilotage-hermes</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/08-pilotage-hermes</loc>
     <lastmod>2026-12-09T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/briques/09-automatisation-dockur</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/09-automatisation-dockur</loc>
     <lastmod>2026-12-08T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/dat/</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/dat/</loc>
     <lastmod>2026-12-11T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/</loc>
     <lastmod>2026-12-08T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/parcours/</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/parcours/</loc>
     <lastmod>2026-12-08T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/adr/</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/adr/</loc>
     <lastmod>2026-12-14T15:08:01.481Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/briques/</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/briques/</loc>
     <lastmod>2026-12-14T15:08:01.481Z</lastmod>
   </url><url>
-    <loc>https://ryna07.tail5243b2.ts.net:8111/tags/</loc>
+    <loc>https://yann0s.github.io/Validation-ai-for-it-ops-docs/tags/</loc>
     <lastmod>2026-12-14T15:08:01.481Z</lastmod>
   </url></urlset>
