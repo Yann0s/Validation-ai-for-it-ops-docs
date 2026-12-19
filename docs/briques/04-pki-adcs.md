@@ -42,8 +42,8 @@ propage par un canal qu'un client non-Windows peut lire : **HTTP**, conformémen
 
 | Élément | Valeur |
 |---|---|
-| Racine | `SRV-PKI-RCA` — Server 2025 Core, WORKGROUP, `10.0.0.250`, `CN=AIITOPS-Root-CA`, 4096 bits, 5 ans (2031), **hors ligne** |
-| Émettrice | `SRV-PKI-ICA` — Server 2025 Core, `aiitops.local`, `10.0.0.10.0.0.230`, `CN=AIITOPS-Issuing-CA`, 4096 bits, 1 an (2027) |
+| Racine | `SRV-PKI-RCA` — Server 2025 Core, WORKGROUP, `10.10.10.251`, `CN=AIITOPS-Root-CA`, 4096 bits, 5 ans (2031), **hors ligne** |
+| Émettrice | `SRV-PKI-ICA` — Server 2025 Core, `aiitops.local`, `10.10.10.230`, `CN=AIITOPS-Issuing-CA`, 4096 bits, 1 an (2027) |
 | Publication | `pki.aiitops.local` (A → `.230`), IIS : `/crl/AIITOPS-Root-CA.crl`, `/crl/AIITOPS-Issuing-CA.crl`, `/certs/*.crt` |
 | CDP du certificat ICA | `http://pki.aiitops.local/crl/AIITOPS-Root-CA.crl` |
 | AIA du certificat ICA | `http://pki.aiitops.local/certs/SRV-PKI-RCA_AIITOPS-Root-CA.crt` |
@@ -118,7 +118,7 @@ Sur l'émettrice : rôle installé, demande de certificat (`win_ca_request`), si
 | `01-racine.txt` | identité et empreinte de la racine, relevé avant coupure |
 | `02-ica-cdp-aia.txt` | certificat de l'ICA et ses deux extensions |
 | `03-publication-http.txt` | les quatre URL, code et taille depuis le DC |
-| `04-chaine-cli02.txt` | `chaine=True` et `certutil -urlfetch` sur `win-client-2` |
+| `04-chaine-cli02.txt` | `chaine=True` et `certutil -urlfetch` sur `cli-02` |
 | `05-publication-ad.txt` | publication AD et conteneurs vérifiés |
 | `06-feuille.txt` | certificat de test et ses extensions |
 | `07-finale.txt` | racine injoignable, PKI toujours servie |

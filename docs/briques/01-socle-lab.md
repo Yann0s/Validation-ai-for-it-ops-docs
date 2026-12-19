@@ -10,7 +10,7 @@ updated: 2026-12-09
 
 # 01 · Socle lab
 
-Hôte `srv-linux` (12 vCPU, 125 Go de RAM, `[ip lab tailnet]` sur le tailnet). Les maquettes Windows sont des conteneurs
+Hôte `ubuntu` (12 vCPU, 125 Go de RAM, `tailscale` sur le tailnet). Les maquettes Windows sont des conteneurs
 Dockur/Docker, pas des VM QEMU gérées à la main.
 
 ## Objectif
@@ -23,7 +23,7 @@ stable et un accès console utilisable à distance.
 - [[adr/ADR-004-adressage-dockur|ADR-004]] — deux adresses par maquette : celle du conteneur et celle de l'invité.
 - Dockur plutôt qu'un hyperviseur classique : la définition de la machine est un `docker-compose.yml` versionné,
   donc relisible et rejouable.
-- `DISK_FMT=qcow2` sur `ad-controller-2` pour garder un disque fin et snapshottable.
+- `DISK_FMT=qcow2` sur `srv-dc2` pour garder un disque fin et snapshottable.
 
 ## Procédure
 
@@ -32,9 +32,9 @@ stable et un accès console utilisable à distance.
    `VERSION`, `LANGUAGE`, `REGION`, `KEYBOARD`, `RAM_SIZE`, `CPU_CORES`, `DISK_SIZE`, `DHCP: "Y"`, `IP`,
    `GATEWAY`, `DNS`, `COMMAND` (script OEM d'installation).
 3. Périphériques : `/dev/kvm` et `/dev/net/tun` en `devices`, `NET_ADMIN` en `cap_add`.
-4. Réseau : macvlan sur `10.0.0.0/24`, passerelle `.254`. Un shim (`docker/setup-macvlan-shim.sh`) permet à
+4. Réseau : macvlan sur `10.10.10.0/24`, passerelle `.254`. Un shim (`docker/setup-macvlan-shim.sh`) permet à
    l'hôte de joindre les invités.
-5. Console : tunnel SSH depuis `srv-linux`, `-L 5901:10.0.0.2400` (ad-controller) et `-L 5903:10.0.0.0.0.244  (ad-controller2), puis un client VNC.
+5. Console : tunnel SSH depuis `ubuntu`, `-L 5901:10.10.10.240:5900` (SRV-DC) et `-L 5903:10.10.10.244:5900` (SRV-DC2), puis un client VNC.
 
 ## Pièges rencontrés
 
@@ -57,6 +57,6 @@ stable et un accès console utilisable à distance.
 
 ## Preuves
 
-À rapatrier depuis `srv-linux` : sortie de `docker compose config`, `ls -l /dev/kvm`, `ip -br a` sur l'hôte, capture
+À rapatrier depuis `ubuntu` : sortie de `docker compose config`, `ls -l /dev/kvm`, `ip -br a` sur l'hôte, capture
 VNC. Cette brique était `done` avant l'ouverture du dépôt ; elle repassera `verified` quand les preuves seront
 committées.

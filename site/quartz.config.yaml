@@ -7,7 +7,7 @@ configuration:
   prefetch: viewport
   analytics: null
   locale: fr-FR
-  baseUrl: vps.tail5243b2.ts.net:8111
+  baseUrl: tailscale:8111
   ignorePatterns:
     - .obsidian
     - templates

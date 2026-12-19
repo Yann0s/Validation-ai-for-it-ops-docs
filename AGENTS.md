@@ -56,7 +56,7 @@ evidence: [evidence/04-pki/2026-12-09-certutil-cainfo.txt]
 ## Ce que l'agent ne fait pas seul
 
 - Modifier AD, DNS, DHCP ou la PKI sans approbation explicite.
-- Supprimer une VM, un snapshot ou un volume de `srv-linux`.
+- Supprimer une VM, un snapshot ou un volume de `ubuntu`.
 - Pousser sur `main` un changement de `lab.yaml` sans que la modification soit justifiée dans le message de commit.
 
 ## Surface de lecture

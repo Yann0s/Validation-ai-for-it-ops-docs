@@ -13,7 +13,7 @@ updated: 2026-12-09
 ## Contexte
 
 Dockur exécute Windows dans un conteneur Docker avec macvlan et `DHCP: "Y"`. Le conteneur et l'invité ont donc
-chacun une adresse sur `10.0.0.0/24`. Les tableaux d'adressage existants mélangent parfois les deux.
+chacun une adresse sur `10.10.10.0/24`. Les tableaux d'adressage existants mélangent parfois les deux.
 
 ## Options
 

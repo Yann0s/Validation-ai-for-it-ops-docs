@@ -3,7 +3,7 @@
 
 preview_c82be6     1 prompts  2026-12-09 15:48 → 2026-12-09 15:48  Fix ERR_CONNECTION_REFUSED on preview URL
 20261112_200337_07106c    14 prompts  2026-12-09 14:27 → 2026-12-09 17:54  Maquettes Windows et macOS via Dockur et wra
-20261209_095751_6c1049     4 prompts  2026-12-09 10:00 → 2026-12-09 15:38  Copier itopsadm.txt de srv-dc vers ubu1
+20261209_095751_6c1049     4 prompts  2026-12-09 10:00 → 2026-12-09 15:38  Copier itopsadm.txt de srv-dc vers ubuntu
 20261209_091334_78d400     3 prompts  2026-12-09 09:38 → 2026-12-09 18:37  Wiki Howto
 20261207_151449_7b1ea8     8 prompts  2026-12-07 15:14 → 2026-12-07 16:14  Installer sous-chef pour Hermes sur Mac
 20261128_104220_dee4ce     1 prompts  2026-11-28 10:42 → 2026-11-28 10:42  Afficher les artefacts du projet

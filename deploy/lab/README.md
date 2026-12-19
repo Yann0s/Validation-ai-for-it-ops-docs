@@ -6,23 +6,23 @@ se rejoue pas toujours le lendemain.
 
 ## `winc.py` — piloter un client Windows en SSH
 
-Depuis `srv-linux` (où `sshpass` est installé et où le réseau `10.0.0.0/24` est routé) :
+Depuis `ubuntu` (où `sshpass` est installé et où le réseau `10.10.10.0/24` est routé) :
 
 ```bash
-python3 winc.py win-client-2 run "hostname"
-python3 winc.py win-client-2 put ./script.ps1 C:/Lab/script.ps1
-python3 winc.py win-client-2 get C:/Lab/captures/capture-20261212-184000.png ./local.png
+python3 winc.py cli-02 run "hostname"
+python3 winc.py cli-02 put ./script.ps1 C:/Lab/script.ps1
+python3 winc.py cli-02 get C:/Lab/captures/capture-20261212-184000.png ./local.png
 ```
 
-Hôtes résolus en dur (`win-client-1`, `win-client-2`, `dc`) ; le mot de passe vient de `WINC_PASSWORD`.
-**Depuis `vps`, `sshpass` est absent** : lancer le script *sur* `srv-linux`, ou copier le fichier là-bas
+Hôtes résolus en dur (`cli-01`, `cli-02`, `dc`) ; le mot de passe vient de `WINC_PASSWORD`.
+**Depuis `vps`, `sshpass` est absent** : lancer le script *sur* `ubuntu`, ou copier le fichier là-bas
 d'abord. Les commandes PowerShell passent en base64 UTF-16 (`-EncodedCommand`), ce qui évite tous
 les problèmes d'échappement — c'est le piège qui coûte le plus de temps quand on appelle PowerShell
 depuis deux shells imbriqués.
 
 ## `capture.ps1` + `mk_shortcut.ps1` — capture d'écran au clavier
 
-Sur la VM cible (ex. `win-client-2`) :
+Sur la VM cible (ex. `cli-02`) :
 
 ```powershell
 # une fois

@@ -37,7 +37,7 @@ pièges rencontrés.
 
 | Ressource | Minimum constaté |
 |---|---|
-| Hôte KVM | 12 vCPU, 125 Go de RAM (`srv-linux`) |
+| Hôte KVM | 12 vCPU, 125 Go de RAM (`ubuntu`) |
 | Stockage | 636 Go sur `/vm-gold`, dont 27 Go libres au 9/12 — à surveiller |
 | Réseau | un /24 dédié, passerelle `.254` |
 | Poste | un client Windows pour les tests d'authentification |

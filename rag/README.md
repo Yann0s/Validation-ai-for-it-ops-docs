@@ -65,7 +65,7 @@ systemctl --user daemon-reload
 systemctl --user enable --now docs-mcp
 systemctl --user status docs-mcp
 
-curl -H "Authorization: Bearer $MCP_DOCS_TOKEN" http://100.86.98.63:8765/health
+curl -H "Authorization: Bearer $MCP_DOCS_TOKEN" http://tailscale:8765/health
 ```
 
 Caractéristiques : écoute sur l'adresse tailnet uniquement, jeton `MCP_DOCS_TOKEN` obligatoire (`.env`),

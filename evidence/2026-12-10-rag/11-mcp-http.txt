@@ -16,7 +16,7 @@ linger : Linger=yes
 ## authentification
   sans jeton  /health → HTTP 401
   avec jeton  /health → {"status": "ok", "chunks": 163}
-  depuis ubu1 (tailnet) → HTTP 401
+  depuis ubuntu (tailnet) → HTTP 401
 
 ## client MCP officiel (SDK mcp 2.3.0, transport streamable HTTP)
 serveur : ai-for-it-ops-docs · protocole 2024-11-05
@@ -25,8 +25,8 @@ outils  : ['docs_search', 'docs_get', 'docs_links', 'docs_adr', 'docs_status']
    docs/briques/03-dc2-replication.md#preuves | 0.016129 | ['vector']
 
 ## journal du service (dernières lignes)
-Dec 10 11:24:33 ryna07 mcp_ro.sh[145897]: 100.109.58.79 "GET /health HTTP/1.1" 401 -
-Dec 10 11:24:35 ryna07 mcp_ro.sh[145897]: 100.86.98.63 "POST /mcp HTTP/1.1" 200 -
-Dec 10 11:24:35 ryna07 mcp_ro.sh[145897]: 100.86.98.63 "POST /mcp HTTP/1.1" 202 -
-Dec 10 11:24:35 ryna07 mcp_ro.sh[145897]: 100.86.98.63 "POST /mcp HTTP/1.1" 200 -
-Dec 10 11:24:35 ryna07 mcp_ro.sh[145897]: 100.86.98.63 "POST /mcp HTTP/1.1" 200 -
+Dec 10 11:24:33 vps mcp_ro.sh[145897]: tailscale "GET /health HTTP/1.1" 401 -
+Dec 10 11:24:35 vps mcp_ro.sh[145897]: tailscale "POST /mcp HTTP/1.1" 200 -
+Dec 10 11:24:35 vps mcp_ro.sh[145897]: tailscale "POST /mcp HTTP/1.1" 202 -
+Dec 10 11:24:35 vps mcp_ro.sh[145897]: tailscale "POST /mcp HTTP/1.1" 200 -
+Dec 10 11:24:35 vps mcp_ro.sh[145897]: tailscale "POST /mcp HTTP/1.1" 200 -

@@ -1,7 +1,7 @@
 # Environnement d'exécution du socle documentaire
 # 2026-12-09T18:42:49
 
-Linux ryna07 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux
+Linux vps 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux
 Python 3.14.9
 v26.12.1
 git version 2.53.0

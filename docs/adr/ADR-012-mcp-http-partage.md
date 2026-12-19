@@ -26,7 +26,7 @@ tiers. Un serveur stdio ne se partage pas : chaque client spawn son propre proce
 ## Décision
 
 Option 2. `rag/mcp_server.py --http` expose `POST /mcp` (JSON-RPC 2.0) et `GET /health`, écoutant sur l'adresse
-tailnet `100.86.98.63:8765`, jeton `MCP_DOCS_TOKEN` obligatoire (lu dans `~/.hermes/.env` par `rag/mcp_ro.sh`).
+tailnet `tailscale:8765`, jeton `MCP_DOCS_TOKEN` obligatoire (lu dans `~/.hermes/.env` par `rag/mcp_ro.sh`).
 L'unité `deploy/systemd/docs-mcp.service` est versionnée dans le dépôt et liée dans `~/.config/systemd/user/`.
 
 Le transport stdio reste en place pour l'agent local : pas de jeton à gérer, pas de port, pas de dépendance réseau

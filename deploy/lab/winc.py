@@ -16,10 +16,10 @@ import sys
 PASSWORD = os.environ.get("WINC_PASSWORD", "")
 
 HOSTS = {
-    "win-client-1": ("10.0.0.10.0.0.242", "User01"),
-    "win-client-2": ("10.0.0.192.10.0.0.247User02"),
-    "dc": ("10.0.0.10.0.0.241", "Administrateur"),
-    "ad-controller": ("10.0.0.192.10.0.0.241Administrateur"),
+    "cli-01": ("10.10.10.242", "User01"),
+    "cli-02": ("10.10.10.247", "User02"),
+    "dc": ("10.10.10.241", "Administrateur"),
+    "srv-dc": ("10.10.10.241", "Administrateur"),
 }
 
 
@@ -39,7 +39,7 @@ def ssh(host, remote_cmd, extra=()):
 
 def main():
     if not PASSWORD:
-        print("WINC_PASSWORD absent — le lire dans lab-credentials.txt (srv-linux:~/)", file=sys.stderr)
+        print("WINC_PASSWORD absent — le lire dans lab-credentials.txt (ubuntu:~/)", file=sys.stderr)
         return 2
     if len(sys.argv) < 3:
         print(__doc__)

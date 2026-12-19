@@ -36,8 +36,8 @@ Hermes Desktop (Mac)
    ▼
 Hermes Agent (vps)
    ├── MCP docs   → RAG documentaire (lecture seule)
-   ├── MCP lab    → srv-linux (AD, DNS, DHCP, PKI)
-   ├── terminal   → srv-linux (docker, snapshots)
+   ├── MCP lab    → srv-lnx01 (AD, DNS, DHCP, PKI)
+   ├── terminal   → ubuntu (docker, snapshots)
    └── state.db   → journal des prompts
 ```
 
@@ -73,15 +73,15 @@ hermes mcp add docs --command /home/hermes/ai-for-it-ops-docs/rag/mcp_ro.sh
 ### Point d'accès partagé (HTTP)
 
 Pour les clients qui ne vivent pas sur `vps` (Claude Code sur le Mac, agents du lab), le même serveur est exposé
-en HTTP sur le tailnet : `http://100.86.98.63:8765/mcp`, jeton porteur obligatoire, unité `systemd --user`
+en HTTP sur le tailnet : `http://tailscale:8765/mcp`, jeton porteur obligatoire, unité `systemd --user`
 versionnée dans `deploy/systemd/docs-mcp.service`.
 
 ```
 systemctl --user status docs-mcp
-curl -H "Authorization: Bearer $MCP_DOCS_TOKEN" http://100.86.98.63:8765/health
+curl -H "Authorization: Bearer $MCP_DOCS_TOKEN" http://tailscale:8765/health
 ```
 
-Vérifié le 10/12 : 401 sans jeton depuis `srv-linux`, 401 sans jeton en local, client MCP officiel (SDK 2.3.0,
+Vérifié le 10/12 : 401 sans jeton depuis `ubuntu`, 401 sans jeton en local, client MCP officiel (SDK 2.3.0,
 streamable HTTP) connecté, 5 outils listés, recherche fonctionnelle. Le serveur est sans état (une connexion
 Postgres par requête) et ne sert pas de flux SSE.
 

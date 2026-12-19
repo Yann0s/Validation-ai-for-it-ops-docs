@@ -7,7 +7,7 @@ StartLimitIntervalSec=0
 Type=simple
 # attend que Postgres réponde : au boot, le cluster système peut démarrer après nous
 ExecStartPre=/usr/bin/pg_isready -h 127.0.0.1 -p 5432 -t 30
-ExecStart=/home/hermes/ai-for-it-ops-docs/rag/mcp_ro.sh --http --host 100.86.98.63 --port 8765
+ExecStart=/home/hermes/ai-for-it-ops-docs/rag/mcp_ro.sh --http --host tailscale --port 8765
 Restart=on-failure
 RestartSec=5
 Environment=PYTHONUNBUFFERED=1

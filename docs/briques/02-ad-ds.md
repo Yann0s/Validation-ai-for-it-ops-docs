@@ -10,7 +10,7 @@ updated: 2026-12-09
 
 # 02 · Active Directory Domain Services
 
-Premier contrôleur `ad-controller` (invité `10.0.0.241`), forêt et domaine `aiitops.local`.
+Premier contrôleur `SRV-DC` (invité `10.10.10.241`), forêt et domaine `aiitops.local`.
 
 ## Objectif
 
@@ -20,7 +20,7 @@ démos MCP (utilisateurs, groupes, unités d'organisation).
 ## Décisions
 
 - Domaine `aiitops.local`, un seul niveau — un lab n'a pas besoin de plusieurs arborescences.
-- Tous les FSMO sur `ad-controller` au départ ; la bascule est testée à la brique 03.
+- Tous les FSMO sur `srv-dc` au départ ; la bascule est testée à la brique 03.
 - Le mot de passe du lab vit dans `seed/ad_seed.json`, hors du dépôt de documentation.
 
 ## Procédure

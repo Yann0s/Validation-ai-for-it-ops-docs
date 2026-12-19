@@ -10,7 +10,7 @@ updated: 2026-12-09
 
 # 05 · Serveur Linux MCP
 
-`srv-linux`, conteneur Linux du lab. Il porte les serveurs MCP qui exposent l'infrastructure Windows aux agents.
+`srv-lnx01`, conteneur Linux du lab. Il porte les serveurs MCP qui exposent l'infrastructure Windows aux agents.
 
 ## Objectif
 
@@ -28,8 +28,8 @@ minimal et une trace auditable de chaque appel.
 
 ## Procédure (à valider)
 
-1. Inventorier ce que `srv-linux` exécute déjà. Constaté le 9/12 : conteneur `qemux/qemu` sur
-   `10.0.0.10.0.0.248` — donc une VM QEMU conteneurisée, pas une maquette Dockur. Adressage interne, image
+1. Inventorier ce que `srv-lnx01` exécute déjà. Constaté le 9/12 : conteneur `qemux/qemu` sur
+   `10.10.10.248` — donc une VM QEMU conteneurisée, pas une maquette Dockur. Adressage interne, image
    invitée et services à documenter.
 2. Déclarer la surface d'outils, un fichier par serveur : `mcp/ad.json`, `mcp/dns.json`, `mcp/dhcp.json`,
    `mcp/pki.json` — nom d'outil, paramètres, portée, lecture ou écriture.
@@ -54,7 +54,7 @@ minimal et une trace auditable de chaque appel.
 
 ## Checklist de validation
 
-- [ ] inventaire de `srv-linux` écrit dans cette page
+- [ ] inventaire de `srv-lnx01` écrit dans cette page
 - [ ] un appel MCP réussi par domaine d'outils
 - [ ] un refus attendu, avec le message d'erreur exact
 - [ ] trace côté Windows (journal de sécurité) pour un appel d'écriture

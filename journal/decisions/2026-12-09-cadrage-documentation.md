@@ -15,7 +15,7 @@ Validées par Yann0s le 9 décembre 2026, après lecture des deux notes d'archit
 |---|---|---|
 | D1 | Dépôt unique `ai-for-it-ops-docs`, privé | deux sorties (publique filtrée, privée) depuis une seule copie |
 | D2 | Site privé servi sur `vps` derrière le tailnet | aucun port public ouvert, accès déjà en place |
-| D3 | Embeddings par API au démarrage&nbsp;: `text-embedding-3-small` | pas d'`ollama`, pas de dépendance à `srv-linux` pour le RAG |
+| D3 | Embeddings par API au démarrage&nbsp;: `text-embedding-3-small` | pas d'`ollama`, pas de dépendance à `ubuntu` pour le RAG |
 | D4 | `embeddinggemma-2` réservé au cas multimodal | décision reportée&nbsp;; réindexation complète si bascule |
 | D5 | Le dépôt de doc héberge aussi `journal/` | le « comment on y est arrivé » reste dans le même dépôt |
 | D6 | Parcours apprenant publié à partir de trois briques `verified` | pas de vitrine à trous |

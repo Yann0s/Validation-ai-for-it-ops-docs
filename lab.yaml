@@ -6,12 +6,12 @@ meta:
   updated: "2026-12-09"
   domain: aiitops.local
   netbios: AIITOPS
-  network: 10.0.0.0/24
-  gateway: 10.0.0.250
+  network: 10.10.10.0/24
+  gateway: 10.10.10.254
   source: "ETAT.md du 2026-11-27 (faits vérifiés) + inventaire docker du 2026-12-09"
 
 hosts:
-  srv-linux:
+  ubuntu:
     tailnet: lab-tailnet-ip
     role: kvm
     user: yannos
@@ -31,45 +31,48 @@ hosts:
     services: [hermes-agent, postgres, rag-mcp, quartz-private]
 
 vms:
-  ad-controller:
+  srv-dc:
     role: dc-primary
     version: "2022"
     language: French
     region: fr-FR
     keyboard: fr
-    container: 10.0.0.192.10.0.0.240 guest: 10.0.0.10.0.0.0.0.241: 8G
+    container: 10.10.10.240
+    guest: 10.10.10.241
+    ram: 8G
     cpus: 4
     disk: 80G
-    oem: docker/oem-ad-controller
+    oem: docker/oem-srv-dc
     notes: "PDC, tous les FSMO. Tunnel VNC : -L 5901:<container>:5900."
-  ad-controller-2:
+  srv-dc2:
     role: dc-secondary
     version: "2022"
-    container: 10.0.0.10.0.0.210.0.0.24410.0.0.10.0.0.245
- 10.0.0.245          # à documenter
+    container: 10.10.10.244
+    guest: 10.10.10.245
+    ram: null            # à documenter
     cpus: null           # à documenter
     disk: 80G
     disk_fmt: qcow2
-    oem: docker/oem-ad-controller-2
+    oem: docker/oem-srv-dc2
     notes: "Promu à l'antenne (install-addsdomaincontroller), DNS installé. VNC : -L 5903:<container>:5900."
-  win-client-1:
+  cli-01:
     role: client
     version: "11"
-    container: 10.0.0.10.0.0.243
-    g10.0.0.24392.168.10.242
-    ram: 10.0.0.242ull           # à documenter
+    container: 10.10.10.243
+    guest: 10.10.10.242
+    ram: null            # à documenter
     disk: null           # à documenter
     oem: docker/oem-cli01
-  win-client-2:
+  cli-02:
     role: client
     version: "11"        # à confirmer
-    container: 10.0.0.10.0.0.246
-    guest: nu10.0.0.246adressage invité à documenter
-  srv-linux:
+    container: 10.10.10.246
+    guest: null          # adressage invité à documenter
+  srv-lnx01:
     role: mcp
     image: qemux/qemu    # VM QEMU conteneurisée, pas Dockur
-    container: 10.0.0.10.0.0.248
-    guest: null  10.0.0.248ssage interne et surface d'outils à documenter (brique 05)
+    container: 10.10.10.248
+    guest: null          # adressage interne et surface d'outils à documenter (brique 05)
 
 secrets:
   lab_credentials: seed/ad_seed.json   # hors dépôt de documentation

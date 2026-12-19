@@ -43,13 +43,13 @@ l'agent lui-même.
 Trois plans, un seul dépôt de documentation&nbsp;:
 
 ```
-   Mac (Yann0s)                    vps (VPS)                     srv-linux (hôte KVM)
+   Mac (Yann0s)                    vps (VPS)                        ubuntu (hôte KVM)
  ┌───────────────┐   tailnet    ┌──────────────────┐   tailnet   ┌────────────────────┐
  │ Hermes Desktop│─────────────▶│ Hermes Agent     │────────────▶│ Docker + Dockur    │
- │ Obsidian      │              │ Postgres+pgvector│             │  ad-controller   .240/.241│
- │ (édition)     │              │ RAG MCP (lecture)│             │  ad-controller-2  .244/.245│
- └───────────────┘              │ site privé Quartz│             │  win-client-1   .243/.242│
-        │                       └──────────────────┘             │  srv-linux (MCP)   │
+ │ Obsidian      │              │ Postgres+pgvector│             │  srv-dc   .240/.241│
+ │ (édition)     │              │ RAG MCP (lecture)│             │  srv-dc2  .244/.245│
+ └───────────────┘              │ site privé Quartz│             │  cli-01   .243/.242│
+        │                       └──────────────────┘             │  srv-lnx01 (MCP)   │
         │ git push                       ▲                       └────────────────────┘
         ▼                                │ git pull (cron 10 min)
  ┌──────────────────────────────────────────────────┐
@@ -65,8 +65,8 @@ Trois plans, un seul dépôt de documentation&nbsp;:
 
 | Cible | URL | Qui voit quoi |
 |---|---|---|
-| **Privée** | `http://vps.tail5243b2.ts.net:8111` | tailnet uniquement — toutes les pages, y compris `private` |
-| **DAT seul** | `http://vps.tail5243b2.ts.net:8222` | tailnet — la racine redirige sur `/dat/` |
+| **Privée** | `http://tailscale:8111` | tailnet uniquement — toutes les pages, y compris `private` |
+| **DAT seul** | `http://tailscale:8222` | tailnet — la racine redirige sur `/dat/` |
 | **Publique** | `https://yann0s.github.io/ai-for-it-ops-docs/` | monde — seules les pages `publish: true` (accueil, brique 00 et quatre ADR) |
 
 La cible privée est servie par une unité utilisateur `quartz-site.service` qui lance
@@ -100,19 +100,19 @@ et `guest` ([[adr/ADR-004-adressage-dockur|ADR-004]]).
 
 | Maquette | Conteneur | Invité | Rôle |
 |---|---|---|---|
-| `ad-controller` | 10.0.0.240 | 10.0.0.241remier contrôleur, PDC, FSMO |
-| `ad-controller-2` | 10.0.0.0.0.2440.10.0.0.210.0.0.245ntrôleur, DNS, autorité émettrice (cible) |
-| `win-client-1` | 10.0.0.243 |10.0.0.2438.10.242 | cli10.0.0.242 |
-| `srv-linux` | à documenter | — | serveurs MCP |
+| `srv-dc` | 10.10.10.240 | 10.10.10.241 | premier contrôleur, PDC, FSMO |
+| `srv-dc2` | 10.10.10.244 | 10.10.10.245 | second contrôleur, DNS, autorité émettrice (cible) |
+| `cli-01` | 10.10.10.243 | 10.10.10.242 | client Windows 11 |
+| `srv-lnx01` | à documenter | — | serveurs MCP |
 
-Réseau `10.0.0.0/24`, passerelle `.254`. Les tunnels VNC visent le **conteneur** (`5900`), l'administration vise
+Réseau `10.10.10.0/24`, passerelle `.254`. Les tunnels VNC visent le **conteneur** (`5900`), l'administration vise
 l'**invité**.
 
 | Flux | Source | Destination | Port | Usage |
 |---|---|---|---|---|
-| Pilotage | `vps` | `srv-linux` | 22 | docker, snapshots |
-| MCP infra | `vps` | `srv-linux` | à définir | outils AD/DNS/DHCP/PKI |
-| VNC | poste | `srv-linux` | 22 → 590x | console des maquettes |
+| Pilotage | `vps` | `ubuntu` | 22 | docker, snapshots |
+| MCP infra | `vps` | `srv-lnx01` | à définir | outils AD/DNS/DHCP/PKI |
+| VNC | poste | `ubuntu` | 22 → 590x | console des maquettes |
 | Documentation | `vps` | GitHub | 443 | pull du corpus |
 | Embeddings | `vps` | OpenRouter | 443 | indexation uniquement |
 
@@ -166,7 +166,7 @@ lancée. Les prompts sont exportés depuis `~/.hermes/state.db` vers `journal/pr
   réindexation toutes les 10 minutes (`git pull` + `rag/index.py`), sauvegarde quotidienne à 03:15.
   Aucune supervision active&nbsp;: une panne ne se voit qu'à l'usage, et c'est assumé pour un lab.
 - Reconstruction complète&nbsp;: `labctl down && labctl up && labctl verify` (cible, brique 09).
-- Sauvegardes&nbsp;: Postgres nocturne, snapshots `srv-linux` avant chaque brique risquée.
+- Sauvegardes&nbsp;: Postgres nocturne, snapshots `ubuntu` avant chaque brique risquée.
 - Supervision&nbsp;: à définir. Aucun engagement avant la brique 08.
 - Contrainte connue&nbsp;: `/vm-gold` à 96&nbsp;% (27 Go libres) — à traiter avant toute nouvelle maquette.
 

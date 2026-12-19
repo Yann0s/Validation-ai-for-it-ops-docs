@@ -34,8 +34,8 @@ Le binaire `node` vit sous `~/.hermes/tools/node-*/bin` : l'ajouter au `PATH` du
 
 | Cible | URL | Mécanisme |
 |---|---|---|
-| Privée | `http://vps.tail5243b2.ts.net:8111` | `quartz-site.service` (unité **utilisateur**) + `tailscale serve --http=8111` |
-| DAT seul | `http://vps.tail5243b2.ts.net:8222` | `quartz-dat.service` + `tailscale serve --http=8222` |
+| Privée | `http://tailscale:8111` | `quartz-site.service` (unité **utilisateur**) + `tailscale serve --http=8111` |
+| DAT seul | `http://tailscale:8222` | `quartz-dat.service` + `tailscale serve --http=8222` |
 | Publique | `https://yann0s.github.io/ai-for-it-ops-docs/` | branche `gh-pages` du dépôt, Pages activé (offre Pro) |
 
 Les deux cibles privées servent le **même répertoire** : `quartz-dat.service` se distingue par
@@ -51,7 +51,7 @@ Le serveur est `deploy/serve_site.py`. Quartz émet des liens **sans extension**
 
 ```bash
 systemctl --user status quartz-site.service     # doit être active
-tailscale serve status                          # doit lister http://vps.tail5243b2.ts.net:8111
+tailscale serve status                          # doit lister http://tailscale:8111
 ```
 
 Après un rebuild, **aucun redémarrage** n'est nécessaire : le service sert le répertoire.

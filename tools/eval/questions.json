@@ -112,7 +112,7 @@
     ]
   },
   {
-    "q": "que contient srv-linux et quelle est son adresse ?",
+    "q": "que contient srv-lnx01 et quelle est son adresse ?",
     "expect": [
       "lab.yaml",
       "docs/briques/05-serveur-mcp.md"

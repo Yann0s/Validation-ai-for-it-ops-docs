@@ -2,7 +2,7 @@
 
 Source de vérité documentaire des deux projets :
 
-- **Lab** — maquettes Windows Server / Active Directory via **Dockur** sur `srv-linux`, et la chaîne MCP associée.
+- **Lab** — maquettes Windows Server / Active Directory via **Dockur** sur `ubuntu`, et la chaîne MCP associée.
 - **Chaîne YouTube** — « AI for IT & OPS », épisodes et matière vidéo.
 
 Ce dépôt n'est pas un export : c'est le lieu où la documentation est écrite, revue et versionnée. Le site web et

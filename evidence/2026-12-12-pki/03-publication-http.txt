@@ -1,5 +1,5 @@
 err: False
-Publication HTTP depuis SRV-DC (pki.aiitops.local -> 192.168.10.230)
+Publication HTTP depuis SRV-DC (pki.aiitops.local -> 10.10.10.230)
 crl/AIITOPS-Root-CA.crl                                        200/712
 crl/AIITOPS-Issuing-CA.crl                                     200/763
 certs/SRV-PKI-RCA_AIITOPS-Root-CA.crt                          200/1299

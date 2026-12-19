@@ -30,7 +30,7 @@ espace 768d.
 
 ## Conséquences
 
-- Aucun modèle à héberger, aucune machine à dimensionner, aucune dépendance à `srv-linux`&nbsp;: le RAG démarre avec une
+- Aucun modèle à héberger, aucune machine à dimensionner, aucune dépendance à `ubuntu`&nbsp;: le RAG démarre avec une
   clé API et Postgres.
 - Coût mesuré&nbsp;: ~0,004&nbsp;$ pour une réindexation complète de 180k tokens&nbsp;; quelques centimes par an en
   incrémental.
